@@ -1,0 +1,14 @@
+[
+    {
+        "amount": 1000.0,
+        "category": "houghs ",
+        "transaction_type": "Income",
+        "date": "22.06.2026"
+    },
+    {
+        "amount": 800.0,
+        "category": "boss ",
+        "transaction_type": "Expense",
+        "date": "22-06-2026"
+    }
+]
